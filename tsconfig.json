@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    // Environnement : Node 24, projet CommonJS ("type": "commonjs")
+    "module": "nodenext",
+    "rewriteRelativeImportExtensions": true,
+    "target": "es2023",
+    "lib": ["es2023"],
+    "types": ["node"],
+
+    // Dossiers : src -> dist (le script "start" lance dist/server.js)
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Compatibilité imports (express, cors, bcrypt, jsonwebtoken…)
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+
+    // Sorties
+    "sourceMap": true,
+
+    // Vérifications de type
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // Divers
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
